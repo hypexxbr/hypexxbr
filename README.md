@@ -45,8 +45,8 @@ foco: Fullstack | Acessibilidade | Clean Code | Open Source | Motion Design
 
 | Empresa | Período | Cargo | Logo |
 |---------|---------|-------|------|
-| **Nexus Digital** | 2023 — 2024 | Editor de Vídeo Jr. | <img src="assets/nexus-digital.png" alt="Nexus Digital" width="120" /> |
-| **Assessoria Alpha** | 2024 — Atual | Editor de Vídeo / Motion Designer | <img src="assets/assessoria-alpha.png" alt="Assessoria Alpha" width="120" /> |
+| **Nexus Digital** | 2025 — 2026 | Editor de Vídeo Jr. | <img src="assets/nexus-digital.png" alt="Nexus Digital" width="120" /> |
+| **Assessoria Alpha** | 2026.1 — 2026.2 | Editor de Vídeo / Motion Designer | <img src="assets/assessoria-alpha.png" alt="Assessoria Alpha" width="120" /> |
 
 **Principais entregas:**
 - 📹 Edição de vídeos institucionais, anúncios pagos (Meta/Google Ads) e conteúdo para redes sociais
