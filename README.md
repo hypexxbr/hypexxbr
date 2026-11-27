@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=5865F2&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+sou+o+Hypexx+%F0%9F%91%8B;Engenharia+de+Software+%7C+CEUB;Desenvolvedor+Fullstack+Jr." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=5865F2&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+sou+o+Celso+Fontes+%F0%9F%91%8B;Engenharia+de+Software+%7C+CEUB;Desenvolvedor+Fullstack+Jr.+%7C+hypexxbr" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <a href="https://github.com/hypexxbr">
     <img src="https://img.shields.io/badge/GitHub-hypexxbr-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
   </a>
-  <a href="https://www.linkedin.com/in/hypexxbr/">
-    <img src="https://img.shields.io/badge/LinkedIn-hypexxbr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://www.linkedin.com/in/celso-fontes/">
+    <img src="https://img.shields.io/badge/LinkedIn-celso--fontes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:hypexxbr@gmail.com">
-    <img src="https://img.shields.io/badge/Email-hypexxbr@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:celsofonttes@gmail.com">
+    <img src="https://img.shields.io/badge/Email-celsofonttes@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://discord.gg/hypexxbr">
     <img src="https://img.shields.io/badge/Discord-hypexxbr-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
@@ -22,7 +22,8 @@
 ## 👨‍💻 Sobre mim
 
 ```yaml
-nome: Hypexx
+nome: Celso Fontes
+usuário: hypexxbr
 localização: Brasília, DF — Brasil
 formação: Engenharia de Software (2º semestre) — CEUB
 status: 🎓 Estudante | 💻 Desenvolvedor Jr. | 🚀 Em busca de estágio
@@ -146,5 +147,5 @@ foco: Fullstack | Acessibilidade | Clean Code | Open Source
 </p>
 
 <p align="center">
-  <sub>Feito com 💜 por <a href="https://github.com/hypexxbr">Hypexx</a> • Última atualização: Novembro 2026</sub>
+  <sub>Feito com 💜 por <a href="https://github.com/hypexxbr">Celso Fontes (hypexxbr)</a> • Última atualização: Novembro 2026</sub>
 </p>
