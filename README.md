@@ -12,8 +12,8 @@
   <a href="mailto:celsofonttes@gmail.com">
     <img src="https://img.shields.io/badge/Email-celsofonttes@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://discord.gg/hypexxbr">
-    <img src="https://img.shields.io/badge/Discord-hypexxbr-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  <a href="https://discord.gg/hypebrk">
+    <img src="https://img.shields.io/badge/Discord-hypebrk-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
 </p>
 
@@ -26,11 +26,30 @@ nome: Celso Fontes
 usuário: hypexxbr
 localização: Brasília, DF — Brasil
 formação: Engenharia de Software (2º semestre) — CEUB
-status: 🎓 Estudante | 💻 Desenvolvedor Jr. | 🚀 Em busca de estágio
-foco: Fullstack | Acessibilidade | Clean Code | Open Source
+status: 🎓 Estudante | 💻 Desenvolvedor Jr. | 🎬 Editor de Vídeo | 🚀 Em busca de estágio
+foco: Fullstack | Acessibilidade | Clean Code | Open Source | Motion Design
 ```
 
 > **Atualmente:** Cursando o 2º semestre de Engenharia de Software no **Centro Universitário de Brasília (CEUB)**. Apaixonado por criar soluções que unam **tecnologia, acessibilidade e boa experiência do usuário**. Buscando minha primeira oportunidade de estágio para aplicar e expandir meus conhecimentos em projetos reais.
+>
+> **Experiência em Edição de Vídeo (2+ anos):** Editor proficiente em **Adobe Premiere Pro** e **After Effects**, com atuação em empresas como **Nexus Digital** e **Assessoria Alpha**. Domínio de storytelling visual, motion graphics, color grading, animações 2D/3D e pós-produção para redes sociais, institucionais e anúncios pagos.
+
+---
+
+## 💼 Experiência Profissional
+
+### 🎬 Edição de Vídeo & Motion Design
+
+| Empresa | Período | Cargo | Logo |
+|---------|---------|-------|------|
+| **Nexus Digital** | 2023 — 2024 | Editor de Vídeo Jr. | <img src="assets/nexus-digital.png" alt="Nexus Digital" width="120" /> |
+| **Assessoria Alpha** | 2024 — Atual | Editor de Vídeo / Motion Designer | <img src="assets/assessoria-alpha.png" alt="Assessoria Alpha" width="120" /> |
+
+**Principais entregas:**
+- 📹 Edição de vídeos institucionais, anúncios pagos (Meta/Google Ads) e conteúdo para redes sociais
+- ✨ Motion graphics e animações 2D no After Effects (lower thirds, transições, kinetic typography)
+- 🎨 Color grading, sound design e finalização para diferentes formatos (Reels, Shorts, YouTube, TV)
+- ⚡ Otimização de pipeline de pós-produção com templates e presets personalizados
 
 ---
 
@@ -54,6 +73,11 @@ foco: Fullstack | Acessibilidade | Clean Code | Open Source
 ### **Banco de Dados & Outros**
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,firebase,aws,vercel" alt="Database & Cloud" />
+</p>
+
+### **🎬 Video & Motion Design**
+<p>
+  <img src="https://skillicons.dev/icons?i=premiere,aftereffects,photoshop,illustrator,figma" alt="Video & Motion" />
 </p>
 
 ---
@@ -100,14 +124,6 @@ foco: Fullstack | Acessibilidade | Clean Code | Open Source
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hypexxbr&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=7" alt="Trophies" />
-</p>
-
----
-
 ## 📈 Atividade Recente
 
 <!--START_SECTION:activity-->
@@ -129,10 +145,10 @@ foco: Fullstack | Acessibilidade | Clean Code | Open Source
 ## 🤝 Vamos nos conectar?
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hypexxbr/" target="_blank">
+  <a href="https://www.linkedin.com/in/celso-fontes/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:hypexxbr@gmail.com" target="_blank">
+  <a href="mailto:celsofonttes@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-Conversar-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/hypexxbr" target="_blank">
