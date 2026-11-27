@@ -9,6 +9,9 @@
   <a href="https://www.linkedin.com/in/celso-fontes/">
     <img src="https://img.shields.io/badge/LinkedIn-celso--fontes-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="https://www.behance.net/gallery/245392331/PORTFOLIO-CELSO-FONTES-20261" target="_blank">
+    <img src="https://img.shields.io/badge/Behance-Portfólio-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance Portfolio" />
+  </a>
   <a href="mailto:celsofonttes@gmail.com">
     <img src="https://img.shields.io/badge/Email-celsofonttes@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -147,6 +150,9 @@ foco: Fullstack | Acessibilidade | Clean Code | Open Source | Motion Design
 <p align="center">
   <a href="https://www.linkedin.com/in/celso-fontes/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.behance.net/gallery/245392331/PORTFOLIO-CELSO-FONTES-20261" target="_blank">
+    <img src="https://img.shields.io/badge/Behance-Ver_Portfólio-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance Portfolio" />
   </a>
   <a href="mailto:celsofonttes@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-Conversar-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
