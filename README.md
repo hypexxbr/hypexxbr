@@ -139,9 +139,6 @@ foco: Fullstack | Acessibilidade | Clean Code | Open Source | Motion Design
 | Instituição | Curso | Período | Status |
 |-------------|-------|---------|--------|
 | **CEUB** | Engenharia de Software | 2025 — 2029 | 🟢 Cursando (2º sem) |
-| **Alura / Rocketseat / etc.** | Cursos complementares | 2024 — Atual | 🟡 Em andamento |
-
-> *Adicione suas certificações aqui conforme for conquistando!*
 
 ---
 
